@@ -1,10 +1,10 @@
 "use client"
 import React from "react";
 import { ShoppingCart, Search, User, Menu, Star, Heart, X } from "lucide-react";
-import { useCart } from "./context/CartContext";
+import { useCart } from "../context/CartContext";
 import Link from "next/link";
 import { useState } from "react";
-import CookiePopup from "../components/CookiePopup";
+import CookiePopup from "../../components/CookiePopup";
 
 const LandingPage = () => {
   const products = [
