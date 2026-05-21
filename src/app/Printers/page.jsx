@@ -137,14 +137,14 @@ export default function PrinterStore() {
         {/* Right Side */}
         <div className="flex items-center gap-6">
           
-          {/* Phone */}
+          {/* Mail */}
           <div className="hidden lg:flex flex-col text-right">
             <span className="text-[10px] text-gray-400 font-bold uppercase">
-              Call Us Now
+              Contact Us
             </span>
 
             <span className="text-sm font-bold text-[#004aad]">
-              +91-877-230-1112
+              contact@printerdriverssupport.com
             </span>
           </div>
 
@@ -437,8 +437,7 @@ export default function PrinterStore() {
           <div>
             <h2 className="text-white font-semibold mb-3">Contact</h2>
             <ul className="space-y-2 text-gray-400">
-              <li>E-mail: info.printerdriverssupport@gmail.com</li>
-              <li>Phone: +91-877-230-1112</li>
+              <li>E-mail: contact@printerdriverssupport.com</li>
             </ul>
             <div className="mt-4 flex space-x-3">
               <a href="#" aria-label="Facebook" className="hover:text-white">
