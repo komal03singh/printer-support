@@ -416,6 +416,104 @@ export default function PrinterSetup() {
           </div>
         </div>
       </div>
+      <footer className="bg-gray-900 text-gray-300 text-sm">
+        <div className="mx-6 md:mx-15 py-10 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-4 gap-12">
+          {/* Column 1 */}
+          <div>
+            <h2 className="text-white font-semibold mb-3">About Us</h2>
+            <p className="leading-6 text-gray-400">
+              printerdriverssupport.com provides setup and troubleshooting guides to
+              help users easily connect and configure their devices.
+            </p>
+          </div>
+
+          {/* Column 3 */}
+          <div>
+            <h2 className="text-white font-semibold mb-3">Popular Guides</h2>
+            <ul className="space-y-2">
+              <li>
+                <a
+                  href="/Setup"
+                  className="hover:text-white transition"
+                >
+                  Printer Offline
+                </a>
+              </li>
+              <li>
+                <a href="/PrinterSetup" className="hover:text-white transition">
+                  Printer Setup
+                </a>
+              </li>
+              <li>
+                <a href="/Setup" className="hover:text-white transition">
+                  Scanner Setup
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 3 */}
+          <div>
+            <h2 className="text-white font-semibold mb-3">Legal</h2>
+            <ul className="flex flex-col gap-1">
+              <li>
+                <a
+                  href="/PrivacyPolicy"
+                  className="hover:text-white transition"
+                >
+                  Privacy Policy
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/RefundReturnPolicy"
+                  className="hover:text-white transition"
+                >
+                  Refund and Return Policy
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/TermsofUse"
+                  className="hover:text-white transition"
+                >
+                  Terms of Use
+                </a>
+              </li>
+              <li>
+                <a href="/Disclaimer" className="hover:text-white transition">
+                  Disclaimer
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 4 */}
+          <div>
+            <h2 className="text-white font-semibold mb-3">Contact</h2>
+            <ul className="space-y-2 text-gray-400">
+              <li>E-mail: contact@printerdriverssupport.com</li>
+            </ul>
+            <div className="mt-4 flex space-x-3">
+              <a href="#" aria-label="Facebook" className="hover:text-white">
+                <i className="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" aria-label="Twitter" className="hover:text-white">
+                <i className="fab fa-twitter"></i>
+              </a>
+              <a href="#" aria-label="YouTube" className="hover:text-white">
+                <i className="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        {/* Bottom bar */}
+        <div className="border-t border-gray-700 text-center py-4 text-gray-500 text-xs">
+          © {new Date().getFullYear()} Printer Drivers Support. All rights
+          reserved.
+        </div>
+      </footer>
     </main>
   );
 }

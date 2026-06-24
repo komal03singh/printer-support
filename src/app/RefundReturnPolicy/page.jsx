@@ -185,7 +185,7 @@ const RefundPolicy = () => {
           </div>
         </div>
         <p className="text-center mt-10 text-slate-400 text-sm">
-          Policy Updated: May 2026 • Printsolutionpro.com Legal
+          Policy Updated: May 2026 • printerdriverssupport.com Legal
         </p>
       </div>
     </div>
