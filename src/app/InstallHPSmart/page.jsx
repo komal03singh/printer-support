@@ -23,7 +23,7 @@ const InstallHPSmart = () => {
     {
       title: "Check and update your Windows version",
       description:
-        "Ensure your PC is running the latest version of Windows 10 or 11. Go to Settings > Windows Update and click 'Check for updates'. HP Smart requires a modern OS to function correctly.",
+        "Ensure your PC is running the latest version of Windows 10 or 11. Go to Settings > Windows Update and click 'Check for updates'. Drivers require a modern OS to function correctly.",
     },
     {
       title: "Disconnect from a VPN",
@@ -96,7 +96,7 @@ const InstallHPSmart = () => {
           {/* Content */}
           <div className="relative z-10">
             <h1 className="text-xl md:text-5xl font-light mb-4 md:mb-8">
-              Complete setup using HP Smart
+              Complete setup
             </h1>
 
             <div className="space-y-4 md:space-y-8">
@@ -115,7 +115,7 @@ const InstallHPSmart = () => {
                 </span>
                 <div>
                   <p className="text-base md:text-2xl pt-1 mb-4">
-                    Install HP Printer Driver to complete setup
+                    Install Printer Driver to complete setup
                   </p>
                   <button
                     onClick={handleInstallClick}

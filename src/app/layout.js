@@ -12,7 +12,7 @@ export const metadata = {
   metadataBase: new URL("https://yourdomain.com"),
 
   title: {
-    default: "Printer Drivers Support | Setup, Installation & Troubleshooting",
+    default: "Printer Setup",
     template: "%s | Printer Drivers Support",
   },
 
@@ -47,7 +47,7 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Printer Drivers Support",
+    title: "Printer Setup",
     description:
       "Printer setup, driver installation, troubleshooting, and wireless printer support.",
     url: "https://www.printerdriverssupport.com/",

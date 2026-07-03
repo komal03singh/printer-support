@@ -73,9 +73,9 @@ const handleSubmit = async (e) => {
           </p>
         </div>
 
-        <div className="w-16 h-16 bg-[#007DBA] rounded-full flex items-center justify-center text-white font-bold text-3xl italic">
+        {/* <div className="w-16 h-16 bg-[#007DBA] rounded-full flex items-center justify-center text-white font-bold text-3xl italic">
           <img src="/hp-icon.png" alt="hp-icon" />
-        </div>
+        </div> */}
       </div>
 
       {/* Main Content */}
@@ -134,7 +134,7 @@ const handleSubmit = async (e) => {
       <div className="bg-white rounded-2xl shadow-xl overflow-hidden mb-15 mx-10">
         <div className="bg-[#007DBA] p-6 text-white text-center">
           <h3 className="text-xl font-bold">
-            How to Fix HP Printer Installation Errors
+            How to Fix Printer Installation Errors
           </h3>
           <p className="text-blue-100 text-sm mt-1">
             Follow these steps carefully to resolve permission and connectivity
@@ -230,7 +230,7 @@ const handleSubmit = async (e) => {
                 Always install the latest and correct driver version.
               </p>
               <ul className="text-gray-600 text-sm list-disc ml-10 space-y-1 pt-3">
-                <li>Visit the official website of HP Inc.</li>
+                <li>Visit the official website of your printer</li>
                 <li>Search your printer model</li>
                 <li>Download the recommended driver for your system</li>
               </ul>
@@ -458,9 +458,6 @@ const handleSubmit = async (e) => {
             clipPath: "polygon(0 0%, 100% 100%, 0 100%)",
           }}
         >
-          <div className="absolute bottom-4 left-6 text-white/40 font-bold text-5xl italic border-4 border-white/40 rounded-full w-20 h-20 flex items-center justify-center">
-            <img src="/hp-icon.png" alt="hp-icon" />
-          </div>
         </div>
       </div>
     </div>
