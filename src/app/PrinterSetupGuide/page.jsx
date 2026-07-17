@@ -313,7 +313,7 @@ export default function PrinterSetupGuide() {
       <p className="text-light mt-2 px-2 text-sm lg:text-base py-4">
         This website provides technical support and setup assistance for printer
         devices. We are an independent service provider and are not affiliated
-        with, endorsed by, or connected to HP Inc. or any printer manufacturer.
+        with, endorsed by, or connected to any printer manufacturer.
         All brand names, trademarks, and logos mentioned on this website are the
         property of their respective owners.
         <br />

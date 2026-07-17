@@ -14,6 +14,12 @@ export default function DriverInstallation() {
   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState("");
 
+  const openChat = () => {
+    if (typeof window !== "undefined" && window.jivo_api) {
+      window.jivo_api.open();
+    }
+  };
+
   const handleChange = (e) => {
   setFormData({
     ...formData,
@@ -124,7 +130,7 @@ const handleSubmit = async (e) => {
             </p>
           </div>
 
-          <button className="mt-8 bg-[#007DBA] hover:bg-[#006699] text-white text-lg py-2 px-10 rounded-lg transition-colors shadow-md">
+          <button onClick={openChat} className="mt-8 bg-[#007DBA] hover:bg-[#006699] text-white text-lg py-2 px-10 rounded-lg transition-colors shadow-md">
             Live Chat Support
           </button>
         </div>

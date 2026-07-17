@@ -48,12 +48,12 @@ function PrinterSetup() {
           <main className="flex-1 flex flex-col md:flex-row md:mt-20 w-full px-8 text-center">
             <div className="md:w-3/5 w-full mt-6 md:mt-0">
               <h1 className="text-4xl md:text-5xl md:text-left font-light mb-6">
-                Set up your HP printer
+                Set up your printer
               </h1>
 
               <p className="text-lg md:text-xl font-light md:text-left mb-10 max-w-3xl md:max-w-2xl opacity-90">
-                Enter your HP product name and model number to get the right HP
-                Smart software and drivers for you
+                Enter your product name and model number to get the right
+                software and drivers for you
               </p>
 
               {/* Input Group */}

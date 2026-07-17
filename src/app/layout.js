@@ -12,7 +12,7 @@ export const metadata = {
   metadataBase: new URL("https://yourdomain.com"),
 
   title: {
-    default: "Printer Setup",
+    default: "24/7 Live Printer Support",
     template: "%s | Printer Drivers Support",
   },
 
@@ -86,6 +86,10 @@ export default function RootLayout({ children }) {
       </head>
 
       <body className={`${mulish.variable} antialiased`}>
+       <Script
+          src="//code.jivosite.com/widget/VQtMS59ITc" 
+          strategy="afterInteractive"
+        />
         <CartProvider>
         {children}
         </CartProvider>
